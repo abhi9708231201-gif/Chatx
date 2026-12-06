@@ -1,0 +1,11 @@
+{
+  "name": "CHATX",
+  "description": "Private Conversations. Real Connections. A sleek, dark-mode private messaging platform with real-time chat, friend discovery, media sharing, disappearing messages, and transparent cryptographic verification.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
